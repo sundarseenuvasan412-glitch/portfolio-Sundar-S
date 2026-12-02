@@ -12,11 +12,11 @@ import { api } from './services/api.js';
 const reveal = { hidden: { opacity: 0, y: 22 }, show: { opacity: 1, y: 0, transition: { duration: 0.55 } } };
 const navItems = ['About', 'Skills', 'Services', 'Projects', 'Certificates', 'Resume', 'Contact'];
 const featuredCertificates = [
-  { _id: 'java-full-stack', name: 'Java Full Stack Developer', certificateUrl: '/SUNDAR_S_Java_Full_Stack_Developer_2026-06-02.pdf' },
-  { _id: 'java', name: 'Java', certificateUrl: '/SUNDAR_S_Java_2026-06-02.pdf' },
-  { _id: 'javascript', name: 'JavaScript', certificateUrl: '/SUNDAR_S_JavaScript_2026-06-02.pdf' },
-  { _id: 'html-css', name: 'HTML & CSS', certificateUrl: '/SUNDAR_S_HTML_CSS_2026-06-02.pdf' },
-  { _id: 'mysql', name: 'MySQL', certificateUrl: '/SUNDAR_S_MySQL_2026-06-02.pdf' }
+  { _id: 'java-full-stack', name: 'Java Full Stack Developer', certificateUrl: '/SUNDAR_S_Java_Full_Stack_Developer_2026-06-02.pdf', previewImage: '/previews/certificate-java-full-stack.jpg' },
+  { _id: 'java', name: 'Java', certificateUrl: '/SUNDAR_S_Java_2026-06-02.pdf', previewImage: '/previews/certificate-java.jpg' },
+  { _id: 'javascript', name: 'JavaScript', certificateUrl: '/SUNDAR_S_JavaScript_2026-06-02.pdf', previewImage: '/previews/certificate-javascript.jpg' },
+  { _id: 'html-css', name: 'HTML & CSS', certificateUrl: '/SUNDAR_S_HTML_CSS_2026-06-02.pdf', previewImage: '/previews/certificate-html-css.jpg' },
+  { _id: 'mysql', name: 'MySQL', certificateUrl: '/SUNDAR_S_MySQL_2026-06-02.pdf', previewImage: '/previews/certificate-mysql.jpg' }
 ];
 const roles = [
   'Java Full Stack Developer',
@@ -468,6 +468,7 @@ function App() {
         <SectionHeading eyebrow="CERTIFICATES" title={<>Learning recognized<br /><span className="gradient-text">and recorded.</span></>} />
         {certificates.length > 0 ? <div className="cert-grid">{certificates.map((certificate) => <article className="certificate-card glass-card" key={certificate._id}>
           {certificate.image ? <img src={certificate.image} alt={`${certificate.name} certificate`} loading="lazy" /> : certificate.certificateUrl?.toLowerCase().endsWith('.pdf') ? <iframe className="certificate-preview-pdf" src={`${certificate.certificateUrl}#toolbar=0&navpanes=0&scrollbar=0&view=FitH`} title={`${certificate.name} certificate preview`} loading="lazy" /> : <div className="certificate-art" aria-hidden="true"><Award size={28} /></div>}
+          {certificate.certificateUrl?.toLowerCase().endsWith('.pdf') && <a className="certificate-mobile-preview" href={certificate.certificateUrl} target="_blank" rel="noreferrer">{certificate.previewImage ? <img src={certificate.previewImage} alt={`${certificate.name} certificate preview`} loading="lazy" /> : <span className="pdf-badge">PDF</span>}<span>Open certificate <ExternalLink size={14} /></span></a>}
           <div className="certificate-details"><h3>{certificate.name}</h3>{(certificate.organization || certificate.completionDate || certificate.description) && <p>{[certificate.organization, certificate.completionDate, certificate.description].filter(Boolean).join(' · ')}</p>}{certificate.certificateUrl && <a className="text-link" href={certificate.certificateUrl} target="_blank" rel="noreferrer">View full certificate <ExternalLink size={14} /></a>}</div>
         </article>)}</div> : <div className="empty-cert glass-card"><div className="empty-award"><Award /></div><div><h3>Your next milestone goes here.</h3><p>Add certificates through the admin dashboard when they're ready.</p></div><span className="empty-line" /></div>}
       </section>
@@ -481,6 +482,7 @@ function App() {
               src="/S_SUNDAR_FULL%20STACK%20DEVELOPER_RESUME.pdf#view=FitH"
               title="Sundar S full stack developer resume"
             />
+            <a className="resume-mobile-preview" href="/S_SUNDAR_FULL%20STACK%20DEVELOPER_RESUME.pdf" target="_blank" rel="noreferrer"><img src="/previews/resume-preview.jpg" alt="First page of Sundar S's resume" loading="lazy" /><span>Open or save resume <ExternalLink size={14} /></span></a>
           </div>
         </div>
       </section>

@@ -50,6 +50,19 @@
 .project-card{cursor:pointer}
 .project-image-placeholder{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;background:radial-gradient(ellipse at 75% 14%,rgba(74,54,139,.42),transparent 44%),linear-gradient(135deg,#171727,#10111c);color:#c3b0ff}
 .project-image-placeholder svg{width:35px;height:35px;opacity:.8}
+.certificate-mobile-preview,.resume-mobile-preview{display:none}
+@media(max-width:760px){
+  .cert-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .certificate-preview-pdf,.resume-pdf{display:none}
+  .certificate-mobile-preview{display:flex;width:100%;flex:none;flex-direction:column;align-items:stretch;gap:0;padding:0;background:#f8f8fc;color:#292938;text-align:center}
+  .certificate-mobile-preview img{display:block;width:100%;height:auto;max-height:300px;object-fit:contain;background:#fff}
+  .certificate-mobile-preview>span:last-child,.resume-mobile-preview>span:last-child{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;margin:14px auto;padding:0 22px;border-radius:28px;background:#2675e8;color:#fff;font-size:13px;font-weight:700}
+  .pdf-badge{display:grid;place-items:center;width:44px;height:44px;margin:30px auto;border-radius:8px;background:#dedee2;color:#fff;font-size:13px;font-weight:800}
+  .resume-preview{height:auto;overflow:visible}
+  .resume-mobile-preview{display:flex;width:min(100%,360px);height:auto;min-height:0;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:0;padding:0;border:0;border-radius:5px;background:transparent;color:#292938;text-align:center;box-shadow:none}
+  .resume-mobile-preview img{display:block;width:100%;height:auto;max-height:520px;object-fit:contain;border-radius:5px;background:#fff;box-shadow:0 22px 60px #0006}
+}
+@media(max-width:480px){.cert-grid{grid-template-columns:1fr}}
 .project-image-placeholder span{font-size:10px;color:var(--muted)}
 .project-modal{width:min(920px,100%)}
 .project-gallery{margin:-4px 0 22px}
