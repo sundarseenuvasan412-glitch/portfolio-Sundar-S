@@ -26,3 +26,5 @@ The first administrator is initialized from `ADMIN_EMAIL` and `ADMIN_PASSWORD` w
 ## Deploy
 
 Deploy `frontend` as a static Vite site and `backend` as a Node service. Configure the environment variables above on the backend, use a managed MongoDB connection string, and use persistent storage for `UPLOAD_DIR` if uploaded images must survive service restarts.
+
+For Vercel, keep the project root at the repository root, use `npm run build` as the build command, and set the output directory to `frontend/dist`. The frontend build invokes Vite through Node directly so it does not depend on execute permissions for npm's generated `.bin/vite` launcher.
