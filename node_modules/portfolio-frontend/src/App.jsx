@@ -361,7 +361,7 @@ function App() {
     </header>
 
     <main>
-      {apiNotice && <div className="api-notice section-wrap" role="status">Live portfolio data could not be loaded: {apiNotice}. Showing the editable starter content where available.</div>}
+      {import.meta.env.DEV && apiNotice && <div className="api-notice section-wrap" role="status">Live portfolio data could not be loaded: {apiNotice}. Showing the editable starter content where available.</div>}
       <section className="hero section-wrap" id="home">
         <div className="hero-copy">
           <motion.div initial="hidden" animate="show" variants={reveal}>

@@ -76,8 +76,6 @@ export const starterProjects = [
       { title: 'Products', src: '/ScrapShop/productpage.png' },
       { title: 'Categories', src: '/ScrapShop/categoriespage.png' },
       { title: 'Your Cart', src: '/ScrapShop/yourcartpage.png' },
-      { title: 'My Orders', src: '/ScrapShop/myorderpage.png' },
-      { title: 'My Account', src: '/ScrapShop/myaccountpage.png' },
       { title: 'Contact', src: '/ScrapShop/contactpage.png' },
       { title: 'Admin Login', src: '/ScrapShop/adminloginpage.png' },
       { title: 'Dashboard', src: '/ScrapShop/dashboardpage.png' }
