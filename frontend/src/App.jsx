@@ -255,7 +255,7 @@ function App() {
   const year = new Date().getFullYear();
 
   function openResume() {
-    window.open('/S_SUNDAR_FULL%20STACK%20DEVELOPER_RESUME.pdf', '_blank', 'noopener,noreferrer');
+    window.open('/S_SUNDAR_RESUME_FULL_STACK_DEVELOPER.pdf', '_blank', 'noopener,noreferrer');
   }
 
   async function signIn(event) {
@@ -479,10 +479,10 @@ function App() {
           <div className="resume-preview">
             <iframe
               className="resume-pdf"
-              src="/S_SUNDAR_FULL%20STACK%20DEVELOPER_RESUME.pdf#view=FitH"
+              src="/S_SUNDAR_RESUME_FULL_STACK_DEVELOPER.pdf#view=FitH"
               title="Sundar S full stack developer resume"
             />
-            <a className="resume-mobile-preview" href="/S_SUNDAR_FULL%20STACK%20DEVELOPER_RESUME.pdf" target="_blank" rel="noreferrer"><img src="/previews/resume-preview.jpg" alt="First page of Sundar S's resume" loading="lazy" /><span>Open or save resume <ExternalLink size={14} /></span></a>
+            <a className="resume-mobile-preview" href="/S_SUNDAR_RESUME_FULL_STACK_DEVELOPER.pdf" target="_blank" rel="noreferrer"><img src="/previews/resume-preview.jpg" alt="First page of Sundar S's resume" loading="lazy" /><span>Open or save resume <ExternalLink size={14} /></span></a>
           </div>
         </div>
       </section>
