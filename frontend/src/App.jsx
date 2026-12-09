@@ -381,14 +381,9 @@ function App() {
           </motion.div>
         </div>
         <motion.div className="hero-visual" initial={{ opacity: 0, scale: .92 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: .8 }}>
-          <div className="orbit orbit-one" /><div className="orbit orbit-two" />
-          <div className="hero-card">
-            <img className="profile-image" src={profile.image} alt={`${profile.name} profile`} />
-            <div className="code-window"><div className="window-dots"><i /><i /><i /></div><div className="code-content"><p><span className="code-purple">const</span> developer = {'{'}</p><p className="indent"><span className="code-blue">name</span>: <span className="code-green">'Sundar'</span>,</p><p className="indent"><span className="code-blue">focus</span>: <span className="code-green">'Full Stack'</span>,</p><p className="indent"><span className="code-blue">passion</span>: <span className="code-green">'Building for people'</span></p><p>{'}'};</p><p className="code-comment">// always learning <span className="blink">_</span></p></div></div>
-            <div className="floating-badge badge-code"><Code2 size={17} /><span>Clean code</span></div>
-            <div className="floating-badge badge-stack"><Layers3 size={17} /><span>Full stack</span></div>
+          <div className="hero-portrait-frame">
+            <img className="hero-portrait-image" src={profile.image} alt={`${profile.name}, software developer`} />
           </div>
-          <div className="hero-glow" />
         </motion.div>
         <a className="scroll-cue" href="#about"><span>Scroll to explore</span><ArrowDown size={15} /></a>
       </section>

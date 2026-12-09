@@ -4,7 +4,7 @@ export const profile = {
   email: 'sundarseenuvasan412@gmail.com',
   phone: '8072235780',
   location: 'Chennai, Tamil Nadu',
-  image: '/profile-photo.jpg',
+  image: '/profile-portrait.png',
   github: 'https://github.com/sundarseenuvasan412-glitch',
   linkedin: 'https://www.linkedin.com/in/sundar175/',
   intro: 'Motivated and enthusiastic Full Stack Developer with knowledge of Java, Spring Boot, React.js, Node.js, and database technologies. Skilled in developing responsive web applications, building RESTful APIs, implementing CRUD operations, and managing databases. Passionate about solving real-world problems and creating user-friendly digital experiences.',
