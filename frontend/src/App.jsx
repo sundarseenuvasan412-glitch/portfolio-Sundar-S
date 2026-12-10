@@ -361,7 +361,6 @@ function App() {
     </header>
 
     <main>
-      {import.meta.env.DEV && apiNotice && <div className="api-notice section-wrap" role="status">Live portfolio data could not be loaded: {apiNotice}. Showing the editable starter content where available.</div>}
       <section className="hero section-wrap" id="home">
         <div className="hero-copy">
           <motion.div initial="hidden" animate="show" variants={reveal}>
@@ -381,8 +380,24 @@ function App() {
           </motion.div>
         </div>
         <motion.div className="hero-visual" initial={{ opacity: 0, scale: .92 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: .8 }}>
-          <div className="hero-portrait-frame">
-            <img className="hero-portrait-image" src={profile.image} alt={`${profile.name}, software developer`} />
+          <div className="hero-glow" />
+          <div className="hero-card">
+            <div className="orbit orbit-one" />
+            <div className="orbit orbit-two" />
+            <img className="profile-image" src={profile.image} alt={`${profile.name}, software developer`} />
+            <div className="floating-badge badge-code"><Code2 size={14} /> Clean code</div>
+            <div className="code-window" aria-label="Developer profile">
+              <div className="window-dots"><i /><i /><i /></div>
+              <div className="code-content">
+                <p><span className="code-purple">const</span> developer = {'{'}</p>
+                <p className="indent">name: <span className="code-green">'Sundar'</span>,</p>
+                <p className="indent">focus: <span className="code-green">'Full Stack'</span>,</p>
+                <p className="indent">passion: <span className="code-green">'Building for people'</span></p>
+                <p>{'}'};</p>
+                <p className="code-comment">// Always learning</p>
+              </div>
+            </div>
+            <div className="floating-badge badge-stack"><Layers3 size={16} /> Full stack</div>
           </div>
         </motion.div>
         <a className="scroll-cue" href="#about"><span>Scroll to explore</span><ArrowDown size={15} /></a>
